@@ -1,0 +1,82 @@
+mi-sitio-web/
+│
+├── index.html  
+│   → Página principal del sitio (inicio).  
+│   Contiene:
+│     - Header, navbar y footer cargados desde /components
+│     - Sección principal con presentación o resumen del sitio
+│     - Enlaces a otras páginas (about, contact)
+│
+├── about.html  
+│   → Página "Acerca de".  
+│   Contiene:
+│     - Información sobre el sitio, persona o empresa
+│     - Fotos o biografía
+│     - Header y footer incluidos desde /components
+│
+├── contact.html  
+│   → Página de contacto.  
+│   Contiene:
+│     - Formulario de contacto (nombre, email, mensaje)
+│     - Enlaces a redes sociales o ubicación
+│     - Header y footer incluidos desde /components
+│
+├── 📁 assets/
+│   → Carpeta para todos los recursos estáticos (CSS, JS, imágenes, etc.)
+│
+│   ├── 📁 css/
+│   │   ├── style.css  
+│   │   │   → Estilos principales del sitio (tipografías, colores, layout general).
+│   │   │
+│   │   └── responsive.css  
+│   │       → Ajustes de diseño para móviles, tabletas y pantallas pequeñas (media queries).
+│   │
+│   ├── 📁 js/
+│   │   ├── main.js  
+│   │   │   → Script principal del sitio (interacciones, animaciones, carga de componentes).
+│   │   │
+│   │   └── utils.js  
+│   │       → Funciones reutilizables (validaciones, helpers, lógica común).
+│   │
+│   ├── 📁 images/
+│   │   ├── logo.png  
+│   │   │   → Logotipo principal del sitio (usado en header o favicon).
+│   │   │
+│   │   ├── banner.jpg  
+│   │   │   → Imagen destacada o fondo principal del sitio.
+│   │   │
+│   │   └── 📁 icons/
+│   │       ├── facebook.svg  
+│   │       └── twitter.svg  
+│   │           → Íconos de redes sociales u otros íconos decorativos.
+│   │
+│   ├── 📁 fonts/
+│   │   └── roboto.woff2  
+│   │       → Fuente personalizada usada en el sitio.
+│   │
+│   └── 📁 videos/
+│       └── intro.mp4  
+│           → Video de presentación o fondo animado.
+│
+├── 📁 components/
+│   → Fragmentos HTML reutilizables (se cargan con JavaScript).
+│
+│   ├── header.html  
+│   │   → Contiene el logotipo y, opcionalmente, un menú superior o título del sitio.
+│   │
+│   ├── navbar.html  
+│   │   → Contiene los enlaces de navegación principales (Inicio, Acerca, Contacto, etc.).
+│   │
+│   └── footer.html  
+│       → Contiene derechos de autor, enlaces a redes sociales y créditos.
+│
+├── 📁 data/
+│   └── info.json  
+│       → Archivo JSON con datos que se usen dinámicamente (por ejemplo, información de usuarios, productos o configuraciones).
+│
+└── 📁 docs/
+    ├── README.md  
+    │   → Descripción general del proyecto, propósito, tecnologías usadas y cómo ejecutarlo.  
+    │
+    └── notas.txt  
+        → Notas personales, ideas o cambios pendientes del desarrollo.
